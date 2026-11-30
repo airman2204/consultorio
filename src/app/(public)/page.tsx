@@ -20,6 +20,9 @@ import {
 import { ScallopedDivider } from '@/components/brand/ScallopedDivider';
 import { LeadMagnetCard } from '@/components/blog/LeadMagnetCard';
 import { BookingSection } from '@/components/booking/BookingSection';
+import { AboutDoctorSection } from '@/components/landing/AboutDoctorSection';
+import { TestimonialsSection } from '@/components/landing/TestimonialsSection';
+import { FaqSection } from '@/components/landing/FaqSection';
 import { BLOG_POSTS } from '@/data/blog-posts';
 
 const ORGANIC_EASE = [0.22, 1, 0.36, 1] as const;
@@ -495,6 +498,10 @@ export default function LandingPage() {
           <BookingSection />
         </motion.div>
       </section>
+
+      <AboutDoctorSection />
+      <TestimonialsSection />
+      <FaqSection />
     </div>
   );
 }
