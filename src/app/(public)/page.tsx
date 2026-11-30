@@ -304,7 +304,13 @@ export default function LandingPage() {
       {/* SERVICIOS INTERACTIVOS POR ETAPA */}
       <section id="servicios" className="bg-white py-16 md:py-24 px-4 sm:px-6">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center max-w-2xl mx-auto space-y-3 mb-10">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, ease: ORGANIC_EASE }}
+            className="text-center max-w-2xl mx-auto space-y-3 mb-10"
+          >
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-ink/60">
               Servicios
             </p>
@@ -315,7 +321,7 @@ export default function LandingPage() {
               Elige la etapa de tu pequeño y descubre cómo te acompaño en cada
               consulta.
             </p>
-          </div>
+          </motion.div>
 
           {/* Tabs animados */}
           <div className="flex justify-center mb-10">
@@ -397,7 +403,13 @@ export default function LandingPage() {
       {/* BLOG EDUCATIVO & LEAD MAGNET */}
       <section className="py-16 md:py-24 px-4 sm:px-6 bg-bg-bone">
         <div className="max-w-6xl mx-auto">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6, ease: ORGANIC_EASE }}
+            className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10"
+          >
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-ink/60">
                 Blog Educativo
@@ -413,9 +425,15 @@ export default function LandingPage() {
               <span>Ver todos los artículos</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
-          </div>
+          </motion.div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.15 }}
+            transition={{ duration: 0.7, delay: 0.1, ease: ORGANIC_EASE }}
+            className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start"
+          >
             <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
               {BLOG_POSTS.slice(0, 2).map((post) => (
                 <Link
@@ -461,15 +479,21 @@ export default function LandingPage() {
             <div className="lg:col-span-4">
               <LeadMagnetCard compact />
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
 
       {/* SECCIÓN AGENDA & UBICACIÓN */}
       <section id="ubicacion" className="py-16 md:py-24 px-4 sm:px-6 bg-white">
-        <div className="max-w-6xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.7, ease: ORGANIC_EASE }}
+          className="max-w-6xl mx-auto"
+        >
           <BookingSection />
-        </div>
+        </motion.div>
       </section>
     </div>
   );
