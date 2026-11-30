@@ -157,7 +157,7 @@ export default function LandingPage() {
       {/* HERO SECTION */}
       <section
         id="inicio"
-        className="relative pt-10 pb-20 md:pt-16 md:pb-28 px-4 sm:px-6 bg-linear-to-br from-[#EEF2EA] via-[#F7F2EA] to-[#F6EAED]"
+        className="relative pt-28 pb-24 md:pt-36 md:pb-32 px-4 sm:px-6 bg-linear-to-br from-[#EEF2EA] via-[#F7F2EA] to-[#F6EAED]"
       >
         {/* Formas pastel flotantes sutiles */}
         <motion.div
@@ -278,7 +278,10 @@ export default function LandingPage() {
         </div>
       </section>
 
-      <ScallopedDivider fillColor="#FFFFFF" />
+      <ScallopedDivider
+        fillColor="#FFFFFF"
+        className="w-full h-10 md:h-14 -mt-10 md:-mt-14 relative z-20"
+      />
 
       {/* SERVICIOS INTERACTIVOS POR ETAPA */}
       <section id="servicios" className="bg-white py-16 md:py-24 px-4 sm:px-6">

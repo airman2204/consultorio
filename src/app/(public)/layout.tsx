@@ -11,7 +11,7 @@ export default function PublicLayout({
   return (
     <div className="min-h-screen flex flex-col bg-bg-bone text-slate-ink">
       <Navbar />
-      <main className="flex-1 pt-24">{children}</main>
+      <main className="flex-1">{children}</main>
       <FloatingWhatsApp />
       <Footer />
     </div>
