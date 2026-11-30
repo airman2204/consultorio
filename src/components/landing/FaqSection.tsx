@@ -40,7 +40,7 @@ export function FaqSection() {
             Preguntas Frecuentes
           </p>
           <h2 className="font-serif text-3xl sm:text-4xl text-slate-ink">
-            Resolvemos tus dudas antes de tu visita
+            Dudas comunes antes de tu cita
           </h2>
         </div>
 

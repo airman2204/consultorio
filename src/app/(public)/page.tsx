@@ -198,9 +198,9 @@ export default function LandingPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-ink/80 max-w-xl leading-relaxed">
-              Medicina pediátrica basada en evidencia, con tiempo para
-              escucharte. Acompaño a tu familia desde el primer día de vida
-              hasta la adolescencia.
+              Consultas pediátricas en Hospital MAC Puebla. Resuelvo tus dudas
+              con calma, reviso cada etapa de su desarrollo y te doy un plan
+              claro para casa.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
@@ -242,10 +242,10 @@ export default function LandingPage() {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-slate-ink">
-                    Atención Personalizada
+                    Consultas de 45 min
                   </p>
                   <p className="text-xs text-slate-ink/70">
-                    Consultas sin prisas
+                    Espacio para preguntar todo
                   </p>
                 </div>
               </div>
@@ -318,11 +318,10 @@ export default function LandingPage() {
               Servicios
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl text-slate-ink">
-              Atención pensada para cada etapa
+              Qué revisamos según su edad
             </h2>
             <p className="text-sm sm:text-base text-slate-ink/75">
-              Elige la etapa de tu pequeño y descubre cómo te acompaño en cada
-              consulta.
+              Selecciona la etapa de tu hijo para ver qué incluye la consulta.
             </p>
           </motion.div>
 

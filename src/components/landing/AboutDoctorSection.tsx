@@ -42,16 +42,15 @@ export function AboutDoctorSection() {
               Sobre la Dra. Perla
             </p>
             <h2 className="font-serif text-3xl sm:text-4xl text-slate-ink leading-tight">
-              Pediatría basada en evidencia,{' '}
+              Pediatría clara,{' '}
               <span className="italic text-slate-ink/80">
-                con tiempo para escuchar a tu familia
+                cercana y sin prisas
               </span>
             </h2>
             <p className="text-sm sm:text-base text-slate-ink/80 leading-relaxed">
-              Creo firmemente en una consulta pediátrica sin prisas, donde cada
-              duda de mamá y papá es válida. Mi objetivo es acompañarte con
-              información clara, trato cálido y seguimiento cercano en cada
-              etapa del crecimiento de tu pequeño.
+              En consulta nos tomamos el tiempo necesario para revisar a tu hijo
+              con calma, explicar qué es normal en su edad y qué señales vigilar
+              en casa, para que salgas del consultorio con tranquilidad.
             </p>
           </div>
 
