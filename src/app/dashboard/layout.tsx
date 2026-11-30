@@ -7,6 +7,7 @@ import {
   CalendarDays,
   FileText,
   MapPin,
+  PenSquare,
   RefreshCw,
   Stethoscope,
   Users,
@@ -33,6 +34,11 @@ const NAV_ITEMS = [
     label: 'Recetario',
     href: '/dashboard/pacientes/demo-mateo#receta',
     icon: FileText,
+  },
+  {
+    label: 'Blog',
+    href: '/dashboard/blog',
+    icon: PenSquare,
   },
 ];
 
