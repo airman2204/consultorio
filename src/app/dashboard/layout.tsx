@@ -22,7 +22,7 @@ const NAV_ITEMS = [
   },
   {
     label: 'Pacientes',
-    href: '/dashboard/pacientes/demo-mateo',
+    href: '/dashboard/agenda#pacientes',
     icon: Users,
   },
   {
@@ -48,7 +48,7 @@ function SidebarNav() {
     <nav className="space-y-1.5" aria-label="Menú clínico">
       {NAV_ITEMS.map((item) => {
         const Icon = item.icon;
-        const isActive = pathname === item.href.split('#')[0];
+        const isActive = pathname === item.href;
         return (
           <Link
             key={item.label}
