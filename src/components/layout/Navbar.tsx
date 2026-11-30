@@ -24,7 +24,7 @@ export function Navbar() {
           className="flex items-center justify-between gap-4 px-4 sm:px-6 py-2.5 rounded-full bg-bg-bone/80 backdrop-blur-md border border-slate-ink/10 shadow-[0_8px_30px_rgba(61,74,69,0.06)]"
         >
           <Link href="/" className="shrink-0">
-            <MonogramPn className="w-10 h-10" showText />
+            <MonogramPn className="w-14 h-14 sm:w-16 sm:h-16" showText />
           </Link>
 
           <div className="hidden md:flex items-center gap-1">
