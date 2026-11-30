@@ -179,11 +179,6 @@ export default function LandingPage() {
             transition={{ duration: 0.7, ease: ORGANIC_EASE }}
             className="lg:col-span-7 space-y-6"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 border border-slate-ink/10 text-xs font-medium text-slate-ink shadow-xs">
-              <span className="w-2 h-2 rounded-full bg-sage-green" />
-              <span>Pediatría con calidez · Puebla</span>
-            </div>
-
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-slate-ink leading-[1.12] tracking-tight">
               Cuidando el{' '}
               <span className="relative inline-block">
@@ -191,7 +186,7 @@ export default function LandingPage() {
                 <span className="absolute bottom-1 inset-x-0 h-3 bg-warm-sand/55 -z-0 rounded-full" />
               </span>{' '}
               y{' '}
-              <span className="italic text-slate-ink/85 underline decoration-primary-pink decoration-4 underline-offset-4">
+              <span className="italic text-[#D99AAA]">
                 bienestar
               </span>{' '}
               de tu pequeño
@@ -277,25 +272,6 @@ export default function LandingPage() {
                 <p className="text-xs font-semibold text-slate-ink">
                   ★★★★★ Familias que confían
                 </p>
-              </motion.div>
-
-              {/* Tarjeta flotante inferior */}
-              <motion.div
-                animate={{ y: [0, 6, 0] }}
-                transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-                className="absolute -bottom-4 -right-2 sm:-right-6 px-4 py-2.5 rounded-2xl bg-white/95 border border-slate-ink/10 shadow-md flex items-center gap-2.5"
-              >
-                <span className="w-8 h-8 rounded-full bg-sage-green/40 flex items-center justify-center">
-                  <Calendar className="w-4 h-4 text-slate-ink" />
-                </span>
-                <div>
-                  <p className="text-[10px] uppercase tracking-wider text-slate-ink/60 font-semibold">
-                    Agenda en línea
-                  </p>
-                  <p className="text-xs font-semibold text-slate-ink">
-                    Disponibilidad en tiempo real
-                  </p>
-                </div>
               </motion.div>
             </div>
           </motion.div>
