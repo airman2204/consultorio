@@ -157,7 +157,7 @@ export default function LandingPage() {
       {/* HERO SECTION */}
       <section
         id="inicio"
-        className="relative pt-10 pb-20 md:pt-16 md:pb-28 px-4 sm:px-6"
+        className="relative pt-10 pb-20 md:pt-16 md:pb-28 px-4 sm:px-6 bg-linear-to-br from-[#EEF2EA] via-[#F7F2EA] to-[#F6EAED]"
       >
         {/* Formas pastel flotantes sutiles */}
         <motion.div
