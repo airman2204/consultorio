@@ -52,13 +52,34 @@ export function LeadMagnetCard({ compact = false }: { compact?: boolean }) {
         <span>PDF gratuito</span>
       </div>
 
-      <h3 className="font-serif text-xl md:text-2xl text-slate-ink leading-snug mb-2">
+      <h3 className="font-serif text-xl md:text-2xl text-slate-ink leading-snug mb-3">
         Descarga gratis: Checklist Pediátrico en PDF
       </h3>
-      <p className="text-sm text-slate-ink/80 mb-5">
-        Tamiz, vacunas y hitos de 0 a 12 meses. Recibe también recordatorios
-        oportunos para su control de niño sano.
-      </p>
+
+      {/* Tarjeta inclinada de vista previa como en la maqueta */}
+      <div className="rounded-2xl bg-white/95 p-4 mb-4 shadow-xs border border-slate-ink/5 -rotate-1 space-y-2">
+        <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-ink/55">
+          Checklist · 0 a 12 meses
+        </p>
+        <ul className="space-y-1.5 text-xs text-slate-ink/85">
+          <li className="flex items-center gap-2">
+            <span className="w-3.5 h-3.5 rounded bg-sage-green/70 inline-block shrink-0" />
+            <span>Tamiz neonatal y auditivo</span>
+          </li>
+          <li className="flex items-center gap-2">
+            <span className="w-3.5 h-3.5 rounded bg-sage-green/70 inline-block shrink-0" />
+            <span>Esquema de vacunas al día</span>
+          </li>
+          <li className="flex items-center gap-2">
+            <span className="w-3.5 h-3.5 rounded bg-primary-pink/70 inline-block shrink-0" />
+            <span>Hitos de desarrollo por mes</span>
+          </li>
+          <li className="flex items-center gap-2">
+            <span className="w-3.5 h-3.5 rounded border border-slate-ink/20 inline-block shrink-0" />
+            <span>Botiquín básico en casa</span>
+          </li>
+        </ul>
+      </div>
 
       {downloadUrl ? (
         <div className="rounded-2xl bg-white/90 p-4 space-y-3 border border-sage-green">

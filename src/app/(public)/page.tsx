@@ -427,46 +427,80 @@ export default function LandingPage() {
             transition={{ duration: 0.7, delay: 0.1, ease: ORGANIC_EASE }}
             className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start"
           >
-            <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
-              {BLOG_POSTS.slice(0, 2).map((post) => (
+            <div className="lg:col-span-8 space-y-6">
+              {/* Tarjeta destacada horizontal */}
+              {BLOG_POSTS[0] && (
                 <Link
-                  key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  className="group rounded-3xl bg-white border border-slate-ink/10 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
+                  href={`/blog/${BLOG_POSTS[0].slug}`}
+                  className="group rounded-3xl bg-white border border-slate-ink/10 overflow-hidden shadow-xs hover:shadow-md transition-all grid grid-cols-1 md:grid-cols-2"
                 >
-                  <div>
-                    <div className="h-44 w-full overflow-hidden">
-                      <img
-                        src={post.image}
-                        alt={post.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                    </div>
-                    <div className="p-6 space-y-3">
-                      <div className="flex items-center justify-between text-xs text-slate-ink/65">
-                        <span
-                          className="px-3 py-1 rounded-full font-medium text-slate-ink"
-                          style={{ backgroundColor: `${post.accentColor}55` }}
-                        >
-                          {post.category}
-                        </span>
-                        <span>{post.readTime}</span>
-                      </div>
-                      <h3 className="font-serif text-xl text-slate-ink group-hover:underline">
-                        {post.title}
-                      </h3>
-                      <p className="text-sm text-slate-ink/75 line-clamp-3">
-                        {post.excerpt}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="px-6 pb-6">
-                    <span className="inline-flex items-center gap-1 text-sm font-medium text-slate-ink">
-                      Leer guía <ArrowRight className="w-4 h-4" />
+                  <div className="h-56 md:h-full w-full overflow-hidden relative">
+                    <img
+                      src={BLOG_POSTS[0].image}
+                      alt={BLOG_POSTS[0].title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 text-[11px] font-medium text-slate-ink">
+                      {BLOG_POSTS[0].category} · Destacado
                     </span>
                   </div>
+                  <div className="p-6 sm:p-8 flex flex-col justify-between space-y-4">
+                    <div className="space-y-3">
+                      <p className="text-xs text-slate-ink/60">
+                        {BLOG_POSTS[0].readTime} · {BLOG_POSTS[0].date}
+                      </p>
+                      <h3 className="font-serif text-2xl text-slate-ink group-hover:underline">
+                        {BLOG_POSTS[0].title}
+                      </h3>
+                      <p className="text-sm text-slate-ink/75 line-clamp-3">
+                        {BLOG_POSTS[0].excerpt}
+                      </p>
+                    </div>
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary-pink/45 text-slate-ink text-xs font-medium">
+                        Leer artículo <ArrowRight className="w-3.5 h-3.5" />
+                      </span>
+                    </div>
+                  </div>
                 </Link>
-              ))}
+              )}
+
+              {/* 2 tarjetas verticales abajo */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {BLOG_POSTS.slice(1, 3).map((post) => (
+                  <Link
+                    key={post.slug}
+                    href={`/blog/${post.slug}`}
+                    className="group rounded-3xl bg-white border border-slate-ink/10 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col justify-between"
+                  >
+                    <div>
+                      <div className="h-44 w-full overflow-hidden relative">
+                        <img
+                          src={post.image}
+                          alt={post.title}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        />
+                        <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/90 text-[11px] font-medium text-slate-ink">
+                          {post.category}
+                        </span>
+                      </div>
+                      <div className="p-6 space-y-2.5">
+                        <p className="text-xs text-slate-ink/60">
+                          {post.readTime} · {post.date}
+                        </p>
+                        <h3 className="font-serif text-xl text-slate-ink group-hover:underline">
+                          {post.title}
+                        </h3>
+                      </div>
+                    </div>
+                    <div className="px-6 pb-6">
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-ink">
+                        Leer artículo <ArrowRight className="w-3.5 h-3.5" />
+                      </span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
             </div>
 
             <div className="lg:col-span-4">
