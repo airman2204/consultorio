@@ -344,16 +344,27 @@ export default function LandingPage() {
               transition={{ duration: 0.35, ease: ORGANIC_EASE }}
               className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
             >
-              {SERVICES_BY_STAGE[activeStage].map((service) => (
-                <div
+              {SERVICES_BY_STAGE[activeStage].map((service, idx) => (
+                <motion.div
                   key={service.title}
-                  className={`rounded-3xl p-6 ${service.bgClass} border border-slate-ink/5 flex flex-col justify-between space-y-5`}
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 0.4,
+                    delay: idx * 0.07,
+                    ease: ORGANIC_EASE,
+                  }}
+                  whileHover={{ y: -6 }}
+                  className={`relative overflow-hidden rounded-[1.75rem] p-6 ${service.bgClass} border border-slate-ink/5 flex flex-col justify-between space-y-6 transition-shadow hover:shadow-md`}
                 >
-                  <div className="space-y-3">
+                  {/* Círculo decorativo superior derecho */}
+                  <div className="absolute -top-8 -right-8 w-28 h-28 rounded-full bg-slate-ink/5 pointer-events-none" />
+
+                  <div className="space-y-3 relative z-10">
                     <div className="w-11 h-11 rounded-2xl bg-white flex items-center justify-center shadow-xs">
                       {service.icon}
                     </div>
-                    <h3 className="font-serif text-xl text-slate-ink">
+                    <h3 className="font-serif text-xl text-slate-ink pt-1">
                       {service.title}
                     </h3>
                     <p className="text-sm text-slate-ink/80 leading-relaxed">
@@ -361,9 +372,10 @@ export default function LandingPage() {
                     </p>
                   </div>
 
-                  <div className="flex items-center justify-between pt-2">
-                    <span className="px-3 py-1 rounded-full bg-white/80 text-[11px] font-medium text-slate-ink">
-                      {service.frequency}
+                  <div className="flex flex-col items-start gap-3 pt-2 relative z-10">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/85 text-[11px] font-medium text-slate-ink">
+                      <Clock className="w-3 h-3 text-slate-ink/70" />
+                      <span>{service.frequency}</span>
                     </span>
                     <Link
                       href="#ubicacion"
@@ -372,7 +384,7 @@ export default function LandingPage() {
                       Agendar →
                     </Link>
                   </div>
-                </div>
+                </motion.div>
               ))}
             </motion.div>
           </AnimatePresence>
